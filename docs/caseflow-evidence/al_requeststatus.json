@@ -1,0 +1,471 @@
+{
+  "@odata.context": "https://org63c8a319.crm4.dynamics.com/api/data/v9.2/$metadata#GlobalOptionSetDefinitions/Microsoft.Dynamics.CRM.OptionSetMetadata/$entity",
+  "MetadataId": "8dc1ecf6-ddf6-f111-a2ce-6045bd8c2903",
+  "HasChanged": null,
+  "IsCustomOptionSet": true,
+  "IsGlobal": true,
+  "IsManaged": false,
+  "Name": "al_requeststatus",
+  "ExternalTypeName": null,
+  "OptionSetType": "Picklist",
+  "IntroducedVersion": "1.0.0.0",
+  "ParentOptionSetName": null,
+  "Description": {
+    "LocalizedLabels": [],
+    "UserLocalizedLabel": null
+  },
+  "DisplayName": {
+    "LocalizedLabels": [
+      {
+        "Label": "Request Status",
+        "LanguageCode": 1033,
+        "IsManaged": false,
+        "MetadataId": "8ec1ecf6-ddf6-f111-a2ce-6045bd8c2903",
+        "HasChanged": null
+      }
+    ],
+    "UserLocalizedLabel": {
+      "Label": "Request Status",
+      "LanguageCode": 1033,
+      "IsManaged": false,
+      "MetadataId": "8ec1ecf6-ddf6-f111-a2ce-6045bd8c2903",
+      "HasChanged": null
+    }
+  },
+  "IsCustomizable": {
+    "Value": true,
+    "CanBeChanged": true,
+    "ManagedPropertyLogicalName": "iscustomizable"
+  },
+  "Options": [
+    {
+      "Value": 120910000,
+      "Color": null,
+      "IsManaged": false,
+      "ExternalValue": "",
+      "ParentValues": [],
+      "Tag": null,
+      "IsHidden": false,
+      "MetadataId": null,
+      "HasChanged": null,
+      "Label": {
+        "LocalizedLabels": [
+          {
+            "Label": "Draft",
+            "LanguageCode": 1033,
+            "IsManaged": false,
+            "MetadataId": "e522afc1-1b81-46c5-b08b-f40e611a42d4",
+            "HasChanged": null
+          }
+        ],
+        "UserLocalizedLabel": {
+          "Label": "Draft",
+          "LanguageCode": 1033,
+          "IsManaged": false,
+          "MetadataId": "e522afc1-1b81-46c5-b08b-f40e611a42d4",
+          "HasChanged": null
+        }
+      },
+      "Description": {
+        "LocalizedLabels": [],
+        "UserLocalizedLabel": null
+      }
+    },
+    {
+      "Value": 120910001,
+      "Color": null,
+      "IsManaged": false,
+      "ExternalValue": "",
+      "ParentValues": [],
+      "Tag": null,
+      "IsHidden": false,
+      "MetadataId": null,
+      "HasChanged": null,
+      "Label": {
+        "LocalizedLabels": [
+          {
+            "Label": "Submitted",
+            "LanguageCode": 1033,
+            "IsManaged": false,
+            "MetadataId": "1a6a3f19-4f5b-49ae-9dc2-ad0ffb9d8482",
+            "HasChanged": null
+          }
+        ],
+        "UserLocalizedLabel": {
+          "Label": "Submitted",
+          "LanguageCode": 1033,
+          "IsManaged": false,
+          "MetadataId": "1a6a3f19-4f5b-49ae-9dc2-ad0ffb9d8482",
+          "HasChanged": null
+        }
+      },
+      "Description": {
+        "LocalizedLabels": [],
+        "UserLocalizedLabel": null
+      }
+    },
+    {
+      "Value": 120910002,
+      "Color": null,
+      "IsManaged": false,
+      "ExternalValue": "",
+      "ParentValues": [],
+      "Tag": null,
+      "IsHidden": false,
+      "MetadataId": null,
+      "HasChanged": null,
+      "Label": {
+        "LocalizedLabels": [
+          {
+            "Label": "Assigned to Officer",
+            "LanguageCode": 1033,
+            "IsManaged": false,
+            "MetadataId": "7ea9afd3-4050-47a1-911f-17e23726e45b",
+            "HasChanged": null
+          }
+        ],
+        "UserLocalizedLabel": {
+          "Label": "Assigned to Officer",
+          "LanguageCode": 1033,
+          "IsManaged": false,
+          "MetadataId": "7ea9afd3-4050-47a1-911f-17e23726e45b",
+          "HasChanged": null
+        }
+      },
+      "Description": {
+        "LocalizedLabels": [],
+        "UserLocalizedLabel": null
+      }
+    },
+    {
+      "Value": 120910003,
+      "Color": null,
+      "IsManaged": false,
+      "ExternalValue": "",
+      "ParentValues": [],
+      "Tag": null,
+      "IsHidden": false,
+      "MetadataId": null,
+      "HasChanged": null,
+      "Label": {
+        "LocalizedLabels": [
+          {
+            "Label": "In Review",
+            "LanguageCode": 1033,
+            "IsManaged": false,
+            "MetadataId": "8c19e862-259c-4628-8075-64d6577a321e",
+            "HasChanged": null
+          }
+        ],
+        "UserLocalizedLabel": {
+          "Label": "In Review",
+          "LanguageCode": 1033,
+          "IsManaged": false,
+          "MetadataId": "8c19e862-259c-4628-8075-64d6577a321e",
+          "HasChanged": null
+        }
+      },
+      "Description": {
+        "LocalizedLabels": [],
+        "UserLocalizedLabel": null
+      }
+    },
+    {
+      "Value": 120910004,
+      "Color": null,
+      "IsManaged": false,
+      "ExternalValue": "",
+      "ParentValues": [],
+      "Tag": null,
+      "IsHidden": false,
+      "MetadataId": null,
+      "HasChanged": null,
+      "Label": {
+        "LocalizedLabels": [
+          {
+            "Label": "More Information Required",
+            "LanguageCode": 1033,
+            "IsManaged": false,
+            "MetadataId": "a8ca131d-abaa-46f4-b8c4-2c9f7a86968e",
+            "HasChanged": null
+          }
+        ],
+        "UserLocalizedLabel": {
+          "Label": "More Information Required",
+          "LanguageCode": 1033,
+          "IsManaged": false,
+          "MetadataId": "a8ca131d-abaa-46f4-b8c4-2c9f7a86968e",
+          "HasChanged": null
+        }
+      },
+      "Description": {
+        "LocalizedLabels": [],
+        "UserLocalizedLabel": null
+      }
+    },
+    {
+      "Value": 120910005,
+      "Color": null,
+      "IsManaged": false,
+      "ExternalValue": "",
+      "ParentValues": [],
+      "Tag": null,
+      "IsHidden": false,
+      "MetadataId": null,
+      "HasChanged": null,
+      "Label": {
+        "LocalizedLabels": [
+          {
+            "Label": "Assigned to Technician",
+            "LanguageCode": 1033,
+            "IsManaged": false,
+            "MetadataId": "261d43b5-dba7-4b0b-936e-ac5ebc519395",
+            "HasChanged": null
+          }
+        ],
+        "UserLocalizedLabel": {
+          "Label": "Assigned to Technician",
+          "LanguageCode": 1033,
+          "IsManaged": false,
+          "MetadataId": "261d43b5-dba7-4b0b-936e-ac5ebc519395",
+          "HasChanged": null
+        }
+      },
+      "Description": {
+        "LocalizedLabels": [],
+        "UserLocalizedLabel": null
+      }
+    },
+    {
+      "Value": 120910006,
+      "Color": null,
+      "IsManaged": false,
+      "ExternalValue": "",
+      "ParentValues": [],
+      "Tag": null,
+      "IsHidden": false,
+      "MetadataId": null,
+      "HasChanged": null,
+      "Label": {
+        "LocalizedLabels": [
+          {
+            "Label": "In Progress",
+            "LanguageCode": 1033,
+            "IsManaged": false,
+            "MetadataId": "2e069dfd-50aa-4b40-a3a8-edf33264f9c6",
+            "HasChanged": null
+          }
+        ],
+        "UserLocalizedLabel": {
+          "Label": "In Progress",
+          "LanguageCode": 1033,
+          "IsManaged": false,
+          "MetadataId": "2e069dfd-50aa-4b40-a3a8-edf33264f9c6",
+          "HasChanged": null
+        }
+      },
+      "Description": {
+        "LocalizedLabels": [],
+        "UserLocalizedLabel": null
+      }
+    },
+    {
+      "Value": 120910007,
+      "Color": null,
+      "IsManaged": false,
+      "ExternalValue": "",
+      "ParentValues": [],
+      "Tag": null,
+      "IsHidden": false,
+      "MetadataId": null,
+      "HasChanged": null,
+      "Label": {
+        "LocalizedLabels": [
+          {
+            "Label": "Work Completed",
+            "LanguageCode": 1033,
+            "IsManaged": false,
+            "MetadataId": "0717d5a2-77a3-457a-ba0c-5c360211a14c",
+            "HasChanged": null
+          }
+        ],
+        "UserLocalizedLabel": {
+          "Label": "Work Completed",
+          "LanguageCode": 1033,
+          "IsManaged": false,
+          "MetadataId": "0717d5a2-77a3-457a-ba0c-5c360211a14c",
+          "HasChanged": null
+        }
+      },
+      "Description": {
+        "LocalizedLabels": [],
+        "UserLocalizedLabel": null
+      }
+    },
+    {
+      "Value": 120910008,
+      "Color": null,
+      "IsManaged": false,
+      "ExternalValue": "",
+      "ParentValues": [],
+      "Tag": null,
+      "IsHidden": false,
+      "MetadataId": null,
+      "HasChanged": null,
+      "Label": {
+        "LocalizedLabels": [
+          {
+            "Label": "Returned to Technician",
+            "LanguageCode": 1033,
+            "IsManaged": false,
+            "MetadataId": "fd12cfaf-86f9-478a-ad2b-2b48561eeca6",
+            "HasChanged": null
+          }
+        ],
+        "UserLocalizedLabel": {
+          "Label": "Returned to Technician",
+          "LanguageCode": 1033,
+          "IsManaged": false,
+          "MetadataId": "fd12cfaf-86f9-478a-ad2b-2b48561eeca6",
+          "HasChanged": null
+        }
+      },
+      "Description": {
+        "LocalizedLabels": [],
+        "UserLocalizedLabel": null
+      }
+    },
+    {
+      "Value": 120910009,
+      "Color": null,
+      "IsManaged": false,
+      "ExternalValue": "",
+      "ParentValues": [],
+      "Tag": null,
+      "IsHidden": false,
+      "MetadataId": null,
+      "HasChanged": null,
+      "Label": {
+        "LocalizedLabels": [
+          {
+            "Label": "Pending Final Decision",
+            "LanguageCode": 1033,
+            "IsManaged": false,
+            "MetadataId": "616208b9-824b-4ce1-ac82-26955a58850b",
+            "HasChanged": null
+          }
+        ],
+        "UserLocalizedLabel": {
+          "Label": "Pending Final Decision",
+          "LanguageCode": 1033,
+          "IsManaged": false,
+          "MetadataId": "616208b9-824b-4ce1-ac82-26955a58850b",
+          "HasChanged": null
+        }
+      },
+      "Description": {
+        "LocalizedLabels": [],
+        "UserLocalizedLabel": null
+      }
+    },
+    {
+      "Value": 120910010,
+      "Color": null,
+      "IsManaged": false,
+      "ExternalValue": "",
+      "ParentValues": [],
+      "Tag": null,
+      "IsHidden": false,
+      "MetadataId": null,
+      "HasChanged": null,
+      "Label": {
+        "LocalizedLabels": [
+          {
+            "Label": "Approved",
+            "LanguageCode": 1033,
+            "IsManaged": false,
+            "MetadataId": "6dd3b92d-2e04-47cf-9518-ca22f21221d4",
+            "HasChanged": null
+          }
+        ],
+        "UserLocalizedLabel": {
+          "Label": "Approved",
+          "LanguageCode": 1033,
+          "IsManaged": false,
+          "MetadataId": "6dd3b92d-2e04-47cf-9518-ca22f21221d4",
+          "HasChanged": null
+        }
+      },
+      "Description": {
+        "LocalizedLabels": [],
+        "UserLocalizedLabel": null
+      }
+    },
+    {
+      "Value": 120910011,
+      "Color": null,
+      "IsManaged": false,
+      "ExternalValue": "",
+      "ParentValues": [],
+      "Tag": null,
+      "IsHidden": false,
+      "MetadataId": null,
+      "HasChanged": null,
+      "Label": {
+        "LocalizedLabels": [
+          {
+            "Label": "Rejected",
+            "LanguageCode": 1033,
+            "IsManaged": false,
+            "MetadataId": "150e9610-d827-4b28-bc06-cddf578a5b20",
+            "HasChanged": null
+          }
+        ],
+        "UserLocalizedLabel": {
+          "Label": "Rejected",
+          "LanguageCode": 1033,
+          "IsManaged": false,
+          "MetadataId": "150e9610-d827-4b28-bc06-cddf578a5b20",
+          "HasChanged": null
+        }
+      },
+      "Description": {
+        "LocalizedLabels": [],
+        "UserLocalizedLabel": null
+      }
+    },
+    {
+      "Value": 120910012,
+      "Color": null,
+      "IsManaged": false,
+      "ExternalValue": "",
+      "ParentValues": [],
+      "Tag": null,
+      "IsHidden": false,
+      "MetadataId": null,
+      "HasChanged": null,
+      "Label": {
+        "LocalizedLabels": [
+          {
+            "Label": "Closed",
+            "LanguageCode": 1033,
+            "IsManaged": false,
+            "MetadataId": "1ce34d70-451b-432e-91b9-b4486c0dc176",
+            "HasChanged": null
+          }
+        ],
+        "UserLocalizedLabel": {
+          "Label": "Closed",
+          "LanguageCode": 1033,
+          "IsManaged": false,
+          "MetadataId": "1ce34d70-451b-432e-91b9-b4486c0dc176",
+          "HasChanged": null
+        }
+      },
+      "Description": {
+        "LocalizedLabels": [],
+        "UserLocalizedLabel": null
+      }
+    }
+  ]
+}

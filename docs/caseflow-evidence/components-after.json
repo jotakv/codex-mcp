@@ -1,0 +1,65 @@
+[
+  {
+    "@odata.etag": "W/\"2431602\"",
+    "componenttype": 300,
+    "rootcomponentbehavior": 0,
+    "objectid": "ff6f2be3-c71b-4378-aab2-dd87135c0da5",
+    "solutioncomponentid": "6df2ffd4-5af6-f111-a2ce-6045bd8c2903"
+  },
+  {
+    "@odata.etag": "W/\"2604707\"",
+    "componenttype": 9,
+    "rootcomponentbehavior": 0,
+    "objectid": "8dc1ecf6-ddf6-f111-a2ce-6045bd8c2903",
+    "solutioncomponentid": "8fc1ecf6-ddf6-f111-a2ce-6045bd8c2903"
+  },
+  {
+    "@odata.etag": "W/\"2604761\"",
+    "componenttype": 9,
+    "rootcomponentbehavior": 0,
+    "objectid": "a410e200-def6-f111-a2ce-6045bd8c2903",
+    "solutioncomponentid": "a610e200-def6-f111-a2ce-6045bd8c2903"
+  },
+  {
+    "@odata.etag": "W/\"2604835\"",
+    "componenttype": 9,
+    "rootcomponentbehavior": 0,
+    "objectid": "a910e200-def6-f111-a2ce-6045bd8c2903",
+    "solutioncomponentid": "f810e200-def6-f111-a2ce-6045bd8c2903"
+  },
+  {
+    "@odata.etag": "W/\"2605937\"",
+    "componenttype": 1,
+    "rootcomponentbehavior": 0,
+    "objectid": "e612e200-def6-f111-a2ce-6045bd8c2903",
+    "solutioncomponentid": "0fab9613-def6-f111-a2ce-6045bd8c2903"
+  },
+  {
+    "@odata.etag": "W/\"2607252\"",
+    "componenttype": 1,
+    "rootcomponentbehavior": 0,
+    "objectid": "cb7d9119-def6-f111-a2ce-6045bd8c2903",
+    "solutioncomponentid": "b97b8c1f-def6-f111-a2ce-6045bd8c2903"
+  },
+  {
+    "@odata.etag": "W/\"2611312\"",
+    "componenttype": 1,
+    "rootcomponentbehavior": 1,
+    "objectid": "eff432f7-2508-44cf-971a-cbe44562dc68",
+    "solutioncomponentid": "09153169-def6-f111-a2ce-6045bd8c2903"
+  },
+  {
+    "@odata.etag": "W/\"2612354\"",
+    "componenttype": 1,
+    "rootcomponentbehavior": 1,
+    "objectid": "608861bc-50a4-4c5f-a02c-21fe1943e2cf",
+    "solutioncomponentid": "b4bf8283-def6-f111-a2ce-6045bd8c2903"
+  },
+  {
+    "@odata.etag": "W/\"2612728\"",
+    "componenttype": 1,
+    "rootcomponentbehavior": 1,
+    "objectid": "70816501-edb9-4740-a16c-6a5efbc05d84",
+    "solutioncomponentid": "cb81018f-def6-f111-a2ce-6045bd8c2903"
+  }
+]

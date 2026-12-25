@@ -1,0 +1,240 @@
+{
+  "@odata.context": "https://org63c8a319.crm4.dynamics.com/api/data/v9.2/$metadata#GlobalOptionSetDefinitions/Microsoft.Dynamics.CRM.OptionSetMetadata/$entity",
+  "MetadataId": "a910e200-def6-f111-a2ce-6045bd8c2903",
+  "HasChanged": null,
+  "IsCustomOptionSet": true,
+  "IsGlobal": true,
+  "IsManaged": false,
+  "Name": "al_channel",
+  "ExternalTypeName": null,
+  "OptionSetType": "Picklist",
+  "IntroducedVersion": "1.0.0.0",
+  "ParentOptionSetName": null,
+  "Description": {
+    "LocalizedLabels": [],
+    "UserLocalizedLabel": null
+  },
+  "DisplayName": {
+    "LocalizedLabels": [
+      {
+        "Label": "Channel",
+        "LanguageCode": 1033,
+        "IsManaged": false,
+        "MetadataId": "aa10e200-def6-f111-a2ce-6045bd8c2903",
+        "HasChanged": null
+      }
+    ],
+    "UserLocalizedLabel": {
+      "Label": "Channel",
+      "LanguageCode": 1033,
+      "IsManaged": false,
+      "MetadataId": "aa10e200-def6-f111-a2ce-6045bd8c2903",
+      "HasChanged": null
+    }
+  },
+  "IsCustomizable": {
+    "Value": true,
+    "CanBeChanged": true,
+    "ManagedPropertyLogicalName": "iscustomizable"
+  },
+  "Options": [
+    {
+      "Value": 120910000,
+      "Color": null,
+      "IsManaged": false,
+      "ExternalValue": "",
+      "ParentValues": [],
+      "Tag": null,
+      "IsHidden": false,
+      "MetadataId": null,
+      "HasChanged": null,
+      "Label": {
+        "LocalizedLabels": [
+          {
+            "Label": "Power Pages",
+            "LanguageCode": 1033,
+            "IsManaged": false,
+            "MetadataId": "4d8af78b-2502-42c7-955f-53f40698f160",
+            "HasChanged": null
+          }
+        ],
+        "UserLocalizedLabel": {
+          "Label": "Power Pages",
+          "LanguageCode": 1033,
+          "IsManaged": false,
+          "MetadataId": "4d8af78b-2502-42c7-955f-53f40698f160",
+          "HasChanged": null
+        }
+      },
+      "Description": {
+        "LocalizedLabels": [],
+        "UserLocalizedLabel": null
+      }
+    },
+    {
+      "Value": 120910001,
+      "Color": null,
+      "IsManaged": false,
+      "ExternalValue": "",
+      "ParentValues": [],
+      "Tag": null,
+      "IsHidden": false,
+      "MetadataId": null,
+      "HasChanged": null,
+      "Label": {
+        "LocalizedLabels": [
+          {
+            "Label": "Model-driven App",
+            "LanguageCode": 1033,
+            "IsManaged": false,
+            "MetadataId": "3f03d196-4372-42e1-9388-ed5f6fc5f32e",
+            "HasChanged": null
+          }
+        ],
+        "UserLocalizedLabel": {
+          "Label": "Model-driven App",
+          "LanguageCode": 1033,
+          "IsManaged": false,
+          "MetadataId": "3f03d196-4372-42e1-9388-ed5f6fc5f32e",
+          "HasChanged": null
+        }
+      },
+      "Description": {
+        "LocalizedLabels": [],
+        "UserLocalizedLabel": null
+      }
+    },
+    {
+      "Value": 120910002,
+      "Color": null,
+      "IsManaged": false,
+      "ExternalValue": "",
+      "ParentValues": [],
+      "Tag": null,
+      "IsHidden": false,
+      "MetadataId": null,
+      "HasChanged": null,
+      "Label": {
+        "LocalizedLabels": [
+          {
+            "Label": "Canvas App",
+            "LanguageCode": 1033,
+            "IsManaged": false,
+            "MetadataId": "0409cc60-5144-4055-ab88-197d98f4edb0",
+            "HasChanged": null
+          }
+        ],
+        "UserLocalizedLabel": {
+          "Label": "Canvas App",
+          "LanguageCode": 1033,
+          "IsManaged": false,
+          "MetadataId": "0409cc60-5144-4055-ab88-197d98f4edb0",
+          "HasChanged": null
+        }
+      },
+      "Description": {
+        "LocalizedLabels": [],
+        "UserLocalizedLabel": null
+      }
+    },
+    {
+      "Value": 120910003,
+      "Color": null,
+      "IsManaged": false,
+      "ExternalValue": "",
+      "ParentValues": [],
+      "Tag": null,
+      "IsHidden": false,
+      "MetadataId": null,
+      "HasChanged": null,
+      "Label": {
+        "LocalizedLabels": [
+          {
+            "Label": "Power Automate",
+            "LanguageCode": 1033,
+            "IsManaged": false,
+            "MetadataId": "2e20ca21-5f10-4bc7-af98-3ccda6582422",
+            "HasChanged": null
+          }
+        ],
+        "UserLocalizedLabel": {
+          "Label": "Power Automate",
+          "LanguageCode": 1033,
+          "IsManaged": false,
+          "MetadataId": "2e20ca21-5f10-4bc7-af98-3ccda6582422",
+          "HasChanged": null
+        }
+      },
+      "Description": {
+        "LocalizedLabels": [],
+        "UserLocalizedLabel": null
+      }
+    },
+    {
+      "Value": 120910004,
+      "Color": null,
+      "IsManaged": false,
+      "ExternalValue": "",
+      "ParentValues": [],
+      "Tag": null,
+      "IsHidden": false,
+      "MetadataId": null,
+      "HasChanged": null,
+      "Label": {
+        "LocalizedLabels": [
+          {
+            "Label": "Integration",
+            "LanguageCode": 1033,
+            "IsManaged": false,
+            "MetadataId": "5e929ca0-c8e6-4949-83c9-79c01dffcb3d",
+            "HasChanged": null
+          }
+        ],
+        "UserLocalizedLabel": {
+          "Label": "Integration",
+          "LanguageCode": 1033,
+          "IsManaged": false,
+          "MetadataId": "5e929ca0-c8e6-4949-83c9-79c01dffcb3d",
+          "HasChanged": null
+        }
+      },
+      "Description": {
+        "LocalizedLabels": [],
+        "UserLocalizedLabel": null
+      }
+    },
+    {
+      "Value": 120910005,
+      "Color": null,
+      "IsManaged": false,
+      "ExternalValue": "",
+      "ParentValues": [],
+      "Tag": null,
+      "IsHidden": false,
+      "MetadataId": null,
+      "HasChanged": null,
+      "Label": {
+        "LocalizedLabels": [
+          {
+            "Label": "Administration",
+            "LanguageCode": 1033,
+            "IsManaged": false,
+            "MetadataId": "d40e31a5-13b1-4457-941a-5553f3740c21",
+            "HasChanged": null
+          }
+        ],
+        "UserLocalizedLabel": {
+          "Label": "Administration",
+          "LanguageCode": 1033,
+          "IsManaged": false,
+          "MetadataId": "d40e31a5-13b1-4457-941a-5553f3740c21",
+          "HasChanged": null
+        }
+      },
+      "Description": {
+        "LocalizedLabels": [],
+        "UserLocalizedLabel": null
+      }
+    }
+  ]
+}

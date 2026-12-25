@@ -1,0 +1,40 @@
+{
+  "MetadataId": "6ed4ee9c-def6-f111-a2ce-6045bd8c2903",
+  "HasChanged": null,
+  "LogicalName": "al_requesttype_code_key",
+  "SchemaName": "al_requesttype_code_key",
+  "EntityLogicalName": "al_requesttype",
+  "KeyAttributes": [
+    "al_code"
+  ],
+  "IsManaged": false,
+  "IntroducedVersion": "1.0.0.0",
+  "EntityKeyIndexStatus": "Active",
+  "AsyncJob": "00000000-0000-0000-0000-000000000000",
+  "IsSynchronous": false,
+  "IsExportKey": false,
+  "IsSecondaryKey": false,
+  "DisplayName": {
+    "LocalizedLabels": [
+      {
+        "Label": "al_requesttype_code_key",
+        "LanguageCode": 1033,
+        "IsManaged": false,
+        "MetadataId": "fc7bbd48-df1c-4c45-be9a-57d3412c4a1c",
+        "HasChanged": null
+      }
+    ],
+    "UserLocalizedLabel": {
+      "Label": "al_requesttype_code_key",
+      "LanguageCode": 1033,
+      "IsManaged": false,
+      "MetadataId": "fc7bbd48-df1c-4c45-be9a-57d3412c4a1c",
+      "HasChanged": null
+    }
+  },
+  "IsCustomizable": {
+    "Value": false,
+    "CanBeChanged": true,
+    "ManagedPropertyLogicalName": "iscustomizable"
+  }
+}

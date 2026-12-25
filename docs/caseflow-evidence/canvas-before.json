@@ -1,0 +1,11 @@
+{
+  "@odata.context": "https://org63c8a319.crm4.dynamics.com/api/data/v9.2/$metadata#canvasapps(canvasappid,name,displayname,lastmodifiedtime,lastpublishtime,appversion,versionnumber)/$entity",
+  "@odata.etag": "W/\"2431605\"",
+  "name": "al_caseflow_e9295",
+  "displayname": "CaseFlow",
+  "appversion": "2026-12-12T18:35:40Z",
+  "canvasappid": "ff6f2be3-c71b-4378-aab2-dd87135c0da5",
+  "lastmodifiedtime": "2026-12-12T18:35:40Z",
+  "lastpublishtime": "2026-12-12T18:35:40Z",
+  "versionnumber": 2431605
+}

@@ -1,0 +1,243 @@
+{
+  "requested": [
+    "prvAppendEntity",
+    "prvAppendSolution",
+    "prvAppendToAttribute",
+    "prvAppendToEntity",
+    "prvAppendToEntityKey",
+    "prvAppendToOptionSet",
+    "prvAppendToRelationship",
+    "prvAppendToSolution",
+    "prvCreateAttribute",
+    "prvCreateEntity",
+    "prvCreateEntityKey",
+    "prvCreateOptionSet",
+    "prvCreateRelationship",
+    "prvExportCustomization",
+    "prvPublishCustomization",
+    "prvReadAttribute",
+    "prvReadEntity",
+    "prvReadEntityKey",
+    "prvReadOptionSet",
+    "prvReadRelationship",
+    "prvReadSolution",
+    "prvWriteAttribute",
+    "prvWriteEntity",
+    "prvWriteOptionSet",
+    "prvWriteRelationship",
+    "prvWriteSolution"
+  ],
+  "response": {
+    "@odata.context": "https://org63c8a319.crm4.dynamics.com/api/data/v9.2/$metadata#Microsoft.Dynamics.CRM.RetrieveUserSetOfPrivilegesByNamesResponse",
+    "RolePrivileges": [
+      {
+        "Depth": "Global",
+        "PrivilegeId": "1ae48019-2ad5-4a28-8482-9542ae96c4e7",
+        "BusinessUnitId": "1d949902-bcf0-f111-84eb-000d3a225696",
+        "PrivilegeName": "prvReadEntityKey",
+        "RecordFilterId": "00000000-0000-0000-0000-000000000000",
+        "RecordFilterUniqueName": ""
+      },
+      {
+        "Depth": "Global",
+        "PrivilegeId": "210dfcd8-6b62-423e-aa40-a5a003dedd57",
+        "BusinessUnitId": "1d949902-bcf0-f111-84eb-000d3a225696",
+        "PrivilegeName": "prvCreateAttribute",
+        "RecordFilterId": "00000000-0000-0000-0000-000000000000",
+        "RecordFilterUniqueName": ""
+      },
+      {
+        "Depth": "Global",
+        "PrivilegeId": "2493b394-f9d7-4604-a6cb-13e1f240450d",
+        "BusinessUnitId": "1d949902-bcf0-f111-84eb-000d3a225696",
+        "PrivilegeName": "prvWriteOptionSet",
+        "RecordFilterId": "00000000-0000-0000-0000-000000000000",
+        "RecordFilterUniqueName": ""
+      },
+      {
+        "Depth": "Global",
+        "PrivilegeId": "2a4e96d7-7bf9-4578-9d4e-1e494c33c1bf",
+        "BusinessUnitId": "1d949902-bcf0-f111-84eb-000d3a225696",
+        "PrivilegeName": "prvWriteEntity",
+        "RecordFilterId": "00000000-0000-0000-0000-000000000000",
+        "RecordFilterUniqueName": ""
+      },
+      {
+        "Depth": "Global",
+        "PrivilegeId": "341e3ebf-74b8-4335-84f3-7f617bb7d081",
+        "BusinessUnitId": "1d949902-bcf0-f111-84eb-000d3a225696",
+        "PrivilegeName": "prvCreateEntity",
+        "RecordFilterId": "00000000-0000-0000-0000-000000000000",
+        "RecordFilterUniqueName": ""
+      },
+      {
+        "Depth": "Global",
+        "PrivilegeId": "3d0ee664-5a08-419e-ae62-c473c68b089d",
+        "BusinessUnitId": "1d949902-bcf0-f111-84eb-000d3a225696",
+        "PrivilegeName": "prvCreateRelationship",
+        "RecordFilterId": "00000000-0000-0000-0000-000000000000",
+        "RecordFilterUniqueName": ""
+      },
+      {
+        "Depth": "Global",
+        "PrivilegeId": "41a24f4e-9456-4e24-8d4e-49bfca0fe913",
+        "BusinessUnitId": "1d949902-bcf0-f111-84eb-000d3a225696",
+        "PrivilegeName": "prvAppendToEntity",
+        "RecordFilterId": "00000000-0000-0000-0000-000000000000",
+        "RecordFilterUniqueName": ""
+      },
+      {
+        "Depth": "Global",
+        "PrivilegeId": "6fa055d5-e524-4eed-a48e-8af713f83ff4",
+        "BusinessUnitId": "1d949902-bcf0-f111-84eb-000d3a225696",
+        "PrivilegeName": "prvWriteAttribute",
+        "RecordFilterId": "00000000-0000-0000-0000-000000000000",
+        "RecordFilterUniqueName": ""
+      },
+      {
+        "Depth": "Global",
+        "PrivilegeId": "707e9700-19ed-4cba-be06-9d7f6e845383",
+        "BusinessUnitId": "1d949902-bcf0-f111-84eb-000d3a225696",
+        "PrivilegeName": "prvAppendToOptionSet",
+        "RecordFilterId": "00000000-0000-0000-0000-000000000000",
+        "RecordFilterUniqueName": ""
+      },
+      {
+        "Depth": "Global",
+        "PrivilegeId": "92c5f167-3b51-40fe-bfdf-dbf9fd94706d",
+        "BusinessUnitId": "1d949902-bcf0-f111-84eb-000d3a225696",
+        "PrivilegeName": "prvWriteRelationship",
+        "RecordFilterId": "00000000-0000-0000-0000-000000000000",
+        "RecordFilterUniqueName": ""
+      },
+      {
+        "Depth": "Global",
+        "PrivilegeId": "9a26a42a-309f-42d9-a218-4d994dd0fa36",
+        "BusinessUnitId": "1d949902-bcf0-f111-84eb-000d3a225696",
+        "PrivilegeName": "prvAppendEntity",
+        "RecordFilterId": "00000000-0000-0000-0000-000000000000",
+        "RecordFilterUniqueName": ""
+      },
+      {
+        "Depth": "Global",
+        "PrivilegeId": "a264eaae-0c71-4370-99d9-4986b33bab60",
+        "BusinessUnitId": "1d949902-bcf0-f111-84eb-000d3a225696",
+        "PrivilegeName": "prvAppendToSolution",
+        "RecordFilterId": "00000000-0000-0000-0000-000000000000",
+        "RecordFilterUniqueName": ""
+      },
+      {
+        "Depth": "Global",
+        "PrivilegeId": "a3311f47-2134-44ee-a258-6774018d4bc3",
+        "BusinessUnitId": "1d949902-bcf0-f111-84eb-000d3a225696",
+        "PrivilegeName": "prvReadEntity",
+        "RecordFilterId": "00000000-0000-0000-0000-000000000000",
+        "RecordFilterUniqueName": ""
+      },
+      {
+        "Depth": "Global",
+        "PrivilegeId": "a8aacfe1-0fb0-4a29-b2d9-4d38220feade",
+        "BusinessUnitId": "1d949902-bcf0-f111-84eb-000d3a225696",
+        "PrivilegeName": "prvExportCustomization",
+        "RecordFilterId": "00000000-0000-0000-0000-000000000000",
+        "RecordFilterUniqueName": ""
+      },
+      {
+        "Depth": "Global",
+        "PrivilegeId": "aa38bf03-556f-418e-ae55-a3e8fbbc0f2d",
+        "BusinessUnitId": "1d949902-bcf0-f111-84eb-000d3a225696",
+        "PrivilegeName": "prvReadRelationship",
+        "RecordFilterId": "00000000-0000-0000-0000-000000000000",
+        "RecordFilterUniqueName": ""
+      },
+      {
+        "Depth": "Global",
+        "PrivilegeId": "b5360d1d-733e-4127-a267-0559e098380d",
+        "BusinessUnitId": "1d949902-bcf0-f111-84eb-000d3a225696",
+        "PrivilegeName": "prvPublishCustomization",
+        "RecordFilterId": "00000000-0000-0000-0000-000000000000",
+        "RecordFilterUniqueName": ""
+      },
+      {
+        "Depth": "Global",
+        "PrivilegeId": "b64e92c8-5d2a-4052-a026-1b73eff9cebf",
+        "BusinessUnitId": "1d949902-bcf0-f111-84eb-000d3a225696",
+        "PrivilegeName": "prvReadSolution",
+        "RecordFilterId": "00000000-0000-0000-0000-000000000000",
+        "RecordFilterUniqueName": ""
+      },
+      {
+        "Depth": "Global",
+        "PrivilegeId": "b8bba513-8fea-42a9-8d69-63d3164964ed",
+        "BusinessUnitId": "1d949902-bcf0-f111-84eb-000d3a225696",
+        "PrivilegeName": "prvAppendToRelationship",
+        "RecordFilterId": "00000000-0000-0000-0000-000000000000",
+        "RecordFilterUniqueName": ""
+      },
+      {
+        "Depth": "Global",
+        "PrivilegeId": "b8caea5d-f379-4295-aa59-38adeb73e853",
+        "BusinessUnitId": "1d949902-bcf0-f111-84eb-000d3a225696",
+        "PrivilegeName": "prvReadAttribute",
+        "RecordFilterId": "00000000-0000-0000-0000-000000000000",
+        "RecordFilterUniqueName": ""
+      },
+      {
+        "Depth": "Global",
+        "PrivilegeId": "bfab24a8-3987-40ec-9828-8cfa938ee756",
+        "BusinessUnitId": "1d949902-bcf0-f111-84eb-000d3a225696",
+        "PrivilegeName": "prvWriteSolution",
+        "RecordFilterId": "00000000-0000-0000-0000-000000000000",
+        "RecordFilterUniqueName": ""
+      },
+      {
+        "Depth": "Global",
+        "PrivilegeId": "c5a27175-f2c7-4582-a6c3-c9f626600284",
+        "BusinessUnitId": "1d949902-bcf0-f111-84eb-000d3a225696",
+        "PrivilegeName": "prvAppendToEntityKey",
+        "RecordFilterId": "00000000-0000-0000-0000-000000000000",
+        "RecordFilterUniqueName": ""
+      },
+      {
+        "Depth": "Global",
+        "PrivilegeId": "ccea7ff5-5e26-4aed-94a4-fcc2d9733f3a",
+        "BusinessUnitId": "1d949902-bcf0-f111-84eb-000d3a225696",
+        "PrivilegeName": "prvAppendSolution",
+        "RecordFilterId": "00000000-0000-0000-0000-000000000000",
+        "RecordFilterUniqueName": ""
+      },
+      {
+        "Depth": "Global",
+        "PrivilegeId": "d3bfa7da-d48e-46f7-8613-3cd2f39e6dc7",
+        "BusinessUnitId": "1d949902-bcf0-f111-84eb-000d3a225696",
+        "PrivilegeName": "prvAppendToAttribute",
+        "RecordFilterId": "00000000-0000-0000-0000-000000000000",
+        "RecordFilterUniqueName": ""
+      },
+      {
+        "Depth": "Global",
+        "PrivilegeId": "e3f45b8e-4872-4bb5-8b84-01ee8f9c9da1",
+        "BusinessUnitId": "1d949902-bcf0-f111-84eb-000d3a225696",
+        "PrivilegeName": "prvReadOptionSet",
+        "RecordFilterId": "00000000-0000-0000-0000-000000000000",
+        "RecordFilterUniqueName": ""
+      },
+      {
+        "Depth": "Global",
+        "PrivilegeId": "e62439f6-3666-4c0a-a732-bde205d8e938",
+        "BusinessUnitId": "1d949902-bcf0-f111-84eb-000d3a225696",
+        "PrivilegeName": "prvCreateOptionSet",
+        "RecordFilterId": "00000000-0000-0000-0000-000000000000",
+        "RecordFilterUniqueName": ""
+      },
+      {
+        "Depth": "Global",
+        "PrivilegeId": "fb2a3c67-3f2b-4903-8276-6d535d678a65",
+        "BusinessUnitId": "1d949902-bcf0-f111-84eb-000d3a225696",
+        "PrivilegeName": "prvCreateEntityKey",
+        "RecordFilterId": "00000000-0000-0000-0000-000000000000",
+        "RecordFilterUniqueName": ""
+      }
+    ]
+  }
+}

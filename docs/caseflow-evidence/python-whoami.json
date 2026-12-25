@@ -1,0 +1,6 @@
+{
+  "@odata.context": "https://org63c8a319.crm4.dynamics.com/api/data/v9.2/$metadata#Microsoft.Dynamics.CRM.WhoAmIResponse",
+  "BusinessUnitId": "1d949902-bcf0-f111-84eb-000d3a225696",
+  "UserId": "7f9b9902-bcf0-f111-84eb-000d3a225696",
+  "OrganizationId": "415e70d7-c1f4-f111-a5e0-000d3a3a0271"
+}

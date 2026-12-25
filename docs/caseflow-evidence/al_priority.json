@@ -1,0 +1,174 @@
+{
+  "@odata.context": "https://org63c8a319.crm4.dynamics.com/api/data/v9.2/$metadata#GlobalOptionSetDefinitions/Microsoft.Dynamics.CRM.OptionSetMetadata/$entity",
+  "MetadataId": "a410e200-def6-f111-a2ce-6045bd8c2903",
+  "HasChanged": null,
+  "IsCustomOptionSet": true,
+  "IsGlobal": true,
+  "IsManaged": false,
+  "Name": "al_priority",
+  "ExternalTypeName": null,
+  "OptionSetType": "Picklist",
+  "IntroducedVersion": "1.0.0.0",
+  "ParentOptionSetName": null,
+  "Description": {
+    "LocalizedLabels": [],
+    "UserLocalizedLabel": null
+  },
+  "DisplayName": {
+    "LocalizedLabels": [
+      {
+        "Label": "Priority",
+        "LanguageCode": 1033,
+        "IsManaged": false,
+        "MetadataId": "a510e200-def6-f111-a2ce-6045bd8c2903",
+        "HasChanged": null
+      }
+    ],
+    "UserLocalizedLabel": {
+      "Label": "Priority",
+      "LanguageCode": 1033,
+      "IsManaged": false,
+      "MetadataId": "a510e200-def6-f111-a2ce-6045bd8c2903",
+      "HasChanged": null
+    }
+  },
+  "IsCustomizable": {
+    "Value": true,
+    "CanBeChanged": true,
+    "ManagedPropertyLogicalName": "iscustomizable"
+  },
+  "Options": [
+    {
+      "Value": 120910000,
+      "Color": null,
+      "IsManaged": false,
+      "ExternalValue": "",
+      "ParentValues": [],
+      "Tag": null,
+      "IsHidden": false,
+      "MetadataId": null,
+      "HasChanged": null,
+      "Label": {
+        "LocalizedLabels": [
+          {
+            "Label": "Low",
+            "LanguageCode": 1033,
+            "IsManaged": false,
+            "MetadataId": "b4021643-ce2c-47ee-ba5c-791c44972362",
+            "HasChanged": null
+          }
+        ],
+        "UserLocalizedLabel": {
+          "Label": "Low",
+          "LanguageCode": 1033,
+          "IsManaged": false,
+          "MetadataId": "b4021643-ce2c-47ee-ba5c-791c44972362",
+          "HasChanged": null
+        }
+      },
+      "Description": {
+        "LocalizedLabels": [],
+        "UserLocalizedLabel": null
+      }
+    },
+    {
+      "Value": 120910001,
+      "Color": null,
+      "IsManaged": false,
+      "ExternalValue": "",
+      "ParentValues": [],
+      "Tag": null,
+      "IsHidden": false,
+      "MetadataId": null,
+      "HasChanged": null,
+      "Label": {
+        "LocalizedLabels": [
+          {
+            "Label": "Normal",
+            "LanguageCode": 1033,
+            "IsManaged": false,
+            "MetadataId": "562327b3-3cc8-4479-ba9f-2b6bf1776cbf",
+            "HasChanged": null
+          }
+        ],
+        "UserLocalizedLabel": {
+          "Label": "Normal",
+          "LanguageCode": 1033,
+          "IsManaged": false,
+          "MetadataId": "562327b3-3cc8-4479-ba9f-2b6bf1776cbf",
+          "HasChanged": null
+        }
+      },
+      "Description": {
+        "LocalizedLabels": [],
+        "UserLocalizedLabel": null
+      }
+    },
+    {
+      "Value": 120910002,
+      "Color": null,
+      "IsManaged": false,
+      "ExternalValue": "",
+      "ParentValues": [],
+      "Tag": null,
+      "IsHidden": false,
+      "MetadataId": null,
+      "HasChanged": null,
+      "Label": {
+        "LocalizedLabels": [
+          {
+            "Label": "High",
+            "LanguageCode": 1033,
+            "IsManaged": false,
+            "MetadataId": "e7b9cd3e-7493-4c24-ab9a-4d93f94d6028",
+            "HasChanged": null
+          }
+        ],
+        "UserLocalizedLabel": {
+          "Label": "High",
+          "LanguageCode": 1033,
+          "IsManaged": false,
+          "MetadataId": "e7b9cd3e-7493-4c24-ab9a-4d93f94d6028",
+          "HasChanged": null
+        }
+      },
+      "Description": {
+        "LocalizedLabels": [],
+        "UserLocalizedLabel": null
+      }
+    },
+    {
+      "Value": 120910003,
+      "Color": null,
+      "IsManaged": false,
+      "ExternalValue": "",
+      "ParentValues": [],
+      "Tag": null,
+      "IsHidden": false,
+      "MetadataId": null,
+      "HasChanged": null,
+      "Label": {
+        "LocalizedLabels": [
+          {
+            "Label": "Urgent",
+            "LanguageCode": 1033,
+            "IsManaged": false,
+            "MetadataId": "691e15b0-fef4-4ad9-b881-cd5b7f0aeb96",
+            "HasChanged": null
+          }
+        ],
+        "UserLocalizedLabel": {
+          "Label": "Urgent",
+          "LanguageCode": 1033,
+          "IsManaged": false,
+          "MetadataId": "691e15b0-fef4-4ad9-b881-cd5b7f0aeb96",
+          "HasChanged": null
+        }
+      },
+      "Description": {
+        "LocalizedLabels": [],
+        "UserLocalizedLabel": null
+      }
+    }
+  ]
+}

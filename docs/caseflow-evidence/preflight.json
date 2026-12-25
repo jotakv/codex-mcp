@@ -1,0 +1,34 @@
+{
+  "identity": {
+    "@odata.context": "https://org63c8a319.crm4.dynamics.com/api/data/v9.2/$metadata#Microsoft.Dynamics.CRM.WhoAmIResponse",
+    "BusinessUnitId": "1d949902-bcf0-f111-84eb-000d3a225696",
+    "UserId": "7f9b9902-bcf0-f111-84eb-000d3a225696",
+    "OrganizationId": "415e70d7-c1f4-f111-a5e0-000d3a3a0271"
+  },
+  "publisher": {
+    "@odata.context": "https://org63c8a319.crm4.dynamics.com/api/data/v9.2/$metadata#publishers(publisherid,uniquename,friendlyname,customizationprefix,customizationoptionvalueprefix)/$entity",
+    "@odata.etag": "W/\"2389580\"",
+    "uniquename": "Allsetic",
+    "publisherid": "e39d0e59-5af6-f111-a2ce-6045bd8c2903",
+    "customizationoptionvalueprefix": 12091,
+    "friendlyname": "Allsetic",
+    "_organizationid_value": "415e70d7-c1f4-f111-a5e0-000d3a3a0271",
+    "customizationprefix": "al"
+  },
+  "solution": {
+    "@odata.context": "https://org63c8a319.crm4.dynamics.com/api/data/v9.2/$metadata#solutions(solutionid,uniquename,friendlyname,ismanaged,_publisherid_value,version)/$entity",
+    "@odata.etag": "W/\"2389600\"",
+    "solutionid": "0bc6ef74-5af6-f111-a2ce-6045bd8c2903",
+    "uniquename": "CaseFlow",
+    "_publisherid_value": "e39d0e59-5af6-f111-a2ce-6045bd8c2903",
+    "ismanaged": false,
+    "version": "1.0.0.0",
+    "friendlyname": "CaseFlow",
+    "_organizationid_value": "415e70d7-c1f4-f111-a5e0-000d3a3a0271"
+  },
+  "sdk_user": {
+    "systemuserid": "7f9b9902-bcf0-f111-84eb-000d3a225696",
+    "domainname": "admin@732n9k2d.onmicrosoft.com",
+    "isdisabled": false
+  }
+}

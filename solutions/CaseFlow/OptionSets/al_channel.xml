@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<optionset Name="al_channel" localizedName="Channel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <OptionSetType>picklist</OptionSetType>
+  <IsGlobal>1</IsGlobal>
+  <IntroducedVersion>1.0.0.0</IntroducedVersion>
+  <IsCustomizable>1</IsCustomizable>
+  <displaynames>
+    <displayname description="Channel" languagecode="1033" />
+  </displaynames>
+  <options>
+    <option value="120910000" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="Power Pages" languagecode="1033" />
+      </labels>
+    </option>
+    <option value="120910001" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="Model-driven App" languagecode="1033" />
+      </labels>
+    </option>
+    <option value="120910002" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="Canvas App" languagecode="1033" />
+      </labels>
+    </option>
+    <option value="120910003" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="Power Automate" languagecode="1033" />
+      </labels>
+    </option>
+    <option value="120910004" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="Integration" languagecode="1033" />
+      </labels>
+    </option>
+    <option value="120910005" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="Administration" languagecode="1033" />
+      </labels>
+    </option>
+  </options>
+</optionset>

@@ -1,0 +1,23 @@
+{
+  "al_requesttype": {
+    "published": {
+      "@odata.context": "https://org63c8a319.crm4.dynamics.com/api/data/v9.2/$metadata#EntityDefinitions(MetadataId,LogicalName,SchemaName,OwnershipType,PrimaryNameAttribute)",
+      "value": []
+    },
+    "as_if_published": {
+      "absent": true,
+      "error": "{\"time\": \"2026-12-13T10:13:23.490485+00:00\", \"method\": \"GET\", \"path\": \"RetrieveEntity(EntityFilters=Microsoft.Dynamics.CRM.EntityFilters'All',LogicalName='al_requesttype',MetadataId=00000000-0000-0000-0000-000000000000,RetrieveAsIfPublished=true)\", \"returncode\": 1, \"stdout\": \"{\\\"error\\\":{\\\"code\\\":\\\"0x80040217\\\",\\\"message\\\":\\\"Could not find an entity with name al_requesttype and id 00000000-0000-0000-0000-000000000000 (2520560).\\\"}}\\n\", \"stderr\": \"\"}"
+    }
+  },
+  "al_request": {
+    "published": {
+      "@odata.context": "https://org63c8a319.crm4.dynamics.com/api/data/v9.2/$metadata#EntityDefinitions(MetadataId,LogicalName,SchemaName,OwnershipType,PrimaryNameAttribute)",
+      "value": []
+    },
+    "as_if_published": {
+      "absent": true,
+      "error": "{\"time\": \"2026-12-13T10:13:25.916884+00:00\", \"method\": \"GET\", \"path\": \"RetrieveEntity(EntityFilters=Microsoft.Dynamics.CRM.EntityFilters'All',LogicalName='al_request',MetadataId=00000000-0000-0000-0000-000000000000,RetrieveAsIfPublished=true)\", \"returncode\": 1, \"stdout\": \"{\\\"error\\\":{\\\"code\\\":\\\"0x80040217\\\",\\\"message\\\":\\\"Could not find an entity with name al_request and id 00000000-0000-0000-0000-000000000000 (2520560).\\\"}}\\n\", \"stderr\": \"\"}"
+    }
+  },
+  "choices": []
+}

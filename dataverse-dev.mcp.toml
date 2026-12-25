@@ -1,0 +1,7 @@
+[mcp_servers.dataverse-org63c8a319]
+command = "cmd"
+args = ["/d", "/c", "npx", "-y", "@microsoft/dataverse", "mcp", "https://org63c8a319.crm4.dynamics.com"]
+startup_timeout_sec = 120
+
+[mcp_servers.dataverse-org63c8a319.env]
+DATAVERSE_OPERATION_CONTEXT = "app=dataverse-skills/1.20.0;skill=mcp-direct;agent=codex"

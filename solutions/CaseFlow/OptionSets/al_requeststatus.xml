@@ -1,0 +1,77 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<optionset Name="al_requeststatus" localizedName="Request Status" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <OptionSetType>picklist</OptionSetType>
+  <IsGlobal>1</IsGlobal>
+  <IntroducedVersion>1.0.0.0</IntroducedVersion>
+  <IsCustomizable>1</IsCustomizable>
+  <displaynames>
+    <displayname description="Request Status" languagecode="1033" />
+  </displaynames>
+  <options>
+    <option value="120910000" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="Draft" languagecode="1033" />
+      </labels>
+    </option>
+    <option value="120910001" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="Submitted" languagecode="1033" />
+      </labels>
+    </option>
+    <option value="120910002" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="Assigned to Officer" languagecode="1033" />
+      </labels>
+    </option>
+    <option value="120910003" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="In Review" languagecode="1033" />
+      </labels>
+    </option>
+    <option value="120910004" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="More Information Required" languagecode="1033" />
+      </labels>
+    </option>
+    <option value="120910005" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="Assigned to Technician" languagecode="1033" />
+      </labels>
+    </option>
+    <option value="120910006" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="In Progress" languagecode="1033" />
+      </labels>
+    </option>
+    <option value="120910007" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="Work Completed" languagecode="1033" />
+      </labels>
+    </option>
+    <option value="120910008" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="Returned to Technician" languagecode="1033" />
+      </labels>
+    </option>
+    <option value="120910009" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="Pending Final Decision" languagecode="1033" />
+      </labels>
+    </option>
+    <option value="120910010" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="Approved" languagecode="1033" />
+      </labels>
+    </option>
+    <option value="120910011" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="Rejected" languagecode="1033" />
+      </labels>
+    </option>
+    <option value="120910012" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="Closed" languagecode="1033" />
+      </labels>
+    </option>
+  </options>
+</optionset>

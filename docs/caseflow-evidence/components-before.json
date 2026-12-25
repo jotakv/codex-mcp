@@ -1,0 +1,12 @@
+{
+  "@odata.context": "https://org63c8a319.crm4.dynamics.com/api/data/v9.2/$metadata#solutioncomponents(componenttype,objectid,solutioncomponentid,rootcomponentbehavior)",
+  "value": [
+    {
+      "@odata.etag": "W/\"2431602\"",
+      "componenttype": 300,
+      "rootcomponentbehavior": 0,
+      "objectid": "ff6f2be3-c71b-4378-aab2-dd87135c0da5",
+      "solutioncomponentid": "6df2ffd4-5af6-f111-a2ce-6045bd8c2903"
+    }
+  ]
+}

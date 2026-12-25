@@ -1,0 +1,135 @@
+{
+  "@odata.context": "https://org63c8a319.crm4.dynamics.com/api/data/v9.2/$metadata#privileges(name,privilegeid)",
+  "value": [
+    {
+      "@odata.etag": "W/\"89619\"",
+      "name": "prvReadOptionSet",
+      "privilegeid": "e3f45b8e-4872-4bb5-8b84-01ee8f9c9da1"
+    },
+    {
+      "@odata.etag": "W/\"89628\"",
+      "name": "prvPublishCustomization",
+      "privilegeid": "b5360d1d-733e-4127-a267-0559e098380d"
+    },
+    {
+      "@odata.etag": "W/\"89665\"",
+      "name": "prvWriteOptionSet",
+      "privilegeid": "2493b394-f9d7-4604-a6cb-13e1f240450d"
+    },
+    {
+      "@odata.etag": "W/\"246927\"",
+      "name": "prvReadSolution",
+      "privilegeid": "b64e92c8-5d2a-4052-a026-1b73eff9cebf"
+    },
+    {
+      "@odata.etag": "W/\"89698\"",
+      "name": "prvWriteEntity",
+      "privilegeid": "2a4e96d7-7bf9-4578-9d4e-1e494c33c1bf"
+    },
+    {
+      "@odata.etag": "W/\"89789\"",
+      "name": "prvReadAttribute",
+      "privilegeid": "b8caea5d-f379-4295-aa59-38adeb73e853"
+    },
+    {
+      "@odata.etag": "W/\"246888\"",
+      "name": "prvAppendToAttribute",
+      "privilegeid": "d3bfa7da-d48e-46f7-8613-3cd2f39e6dc7"
+    },
+    {
+      "@odata.etag": "W/\"246895\"",
+      "name": "prvAppendToSolution",
+      "privilegeid": "a264eaae-0c71-4370-99d9-4986b33bab60"
+    },
+    {
+      "@odata.etag": "W/\"246908\"",
+      "name": "prvAppendToEntity",
+      "privilegeid": "41a24f4e-9456-4e24-8d4e-49bfca0fe913"
+    },
+    {
+      "@odata.etag": "W/\"89854\"",
+      "name": "prvExportCustomization",
+      "privilegeid": "a8aacfe1-0fb0-4a29-b2d9-4d38220feade"
+    },
+    {
+      "@odata.etag": "W/\"376492\"",
+      "name": "prvAppendEntity",
+      "privilegeid": "9a26a42a-309f-42d9-a218-4d994dd0fa36"
+    },
+    {
+      "@odata.etag": "W/\"246918\"",
+      "name": "prvAppendToRelationship",
+      "privilegeid": "b8bba513-8fea-42a9-8d69-63d3164964ed"
+    },
+    {
+      "@odata.etag": "W/\"89936\"",
+      "name": "prvReadEntity",
+      "privilegeid": "a3311f47-2134-44ee-a258-6774018d4bc3"
+    },
+    {
+      "@odata.etag": "W/\"89946\"",
+      "name": "prvCreateEntityKey",
+      "privilegeid": "fb2a3c67-3f2b-4903-8276-6d535d678a65"
+    },
+    {
+      "@odata.etag": "W/\"90000\"",
+      "name": "prvCreateEntity",
+      "privilegeid": "341e3ebf-74b8-4335-84f3-7f617bb7d081"
+    },
+    {
+      "@odata.etag": "W/\"90046\"",
+      "name": "prvWriteAttribute",
+      "privilegeid": "6fa055d5-e524-4eed-a48e-8af713f83ff4"
+    },
+    {
+      "@odata.etag": "W/\"246947\"",
+      "name": "prvWriteSolution",
+      "privilegeid": "bfab24a8-3987-40ec-9828-8cfa938ee756"
+    },
+    {
+      "@odata.etag": "W/\"90082\"",
+      "name": "prvReadEntityKey",
+      "privilegeid": "1ae48019-2ad5-4a28-8482-9542ae96c4e7"
+    },
+    {
+      "@odata.etag": "W/\"246943\"",
+      "name": "prvAppendToOptionSet",
+      "privilegeid": "707e9700-19ed-4cba-be06-9d7f6e845383"
+    },
+    {
+      "@odata.etag": "W/\"90137\"",
+      "name": "prvReadRelationship",
+      "privilegeid": "aa38bf03-556f-418e-ae55-a3e8fbbc0f2d"
+    },
+    {
+      "@odata.etag": "W/\"90145\"",
+      "name": "prvCreateAttribute",
+      "privilegeid": "210dfcd8-6b62-423e-aa40-a5a003dedd57"
+    },
+    {
+      "@odata.etag": "W/\"90224\"",
+      "name": "prvCreateOptionSet",
+      "privilegeid": "e62439f6-3666-4c0a-a732-bde205d8e938"
+    },
+    {
+      "@odata.etag": "W/\"90244\"",
+      "name": "prvCreateRelationship",
+      "privilegeid": "3d0ee664-5a08-419e-ae62-c473c68b089d"
+    },
+    {
+      "@odata.etag": "W/\"246915\"",
+      "name": "prvAppendToEntityKey",
+      "privilegeid": "c5a27175-f2c7-4582-a6c3-c9f626600284"
+    },
+    {
+      "@odata.etag": "W/\"90323\"",
+      "name": "prvWriteRelationship",
+      "privilegeid": "92c5f167-3b51-40fe-bfdf-dbf9fd94706d"
+    },
+    {
+      "@odata.etag": "W/\"246937\"",
+      "name": "prvAppendSolution",
+      "privilegeid": "ccea7ff5-5e26-4aed-94a4-fcc2d9733f3a"
+    }
+  ]
+}
